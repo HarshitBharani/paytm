@@ -5,7 +5,7 @@ export const authMiddleware = async (req, res, next) => {
   const token = req.headers.authorization.split(" ")[1];
   try {
     const decoded = await jwt.verify(token, JWT_SECRET);
-    res._id = decoded?._id;
+    req._id = decoded?._id;
     next();
   } catch (e) {
     console.error(e);

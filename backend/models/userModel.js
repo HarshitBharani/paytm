@@ -9,6 +9,7 @@ const userSchema = new Schema({
     required: true,
     minLength: 6,
   },
+  name: String,
 });
 
-export const User = model("user", userSchema);
+export const User = model("User", userSchema);
